@@ -103,7 +103,7 @@ AI 모델 종류와 상관없이 [비슷한 질문에는 비슷하게 평범한 
 |12|[Calculus of Construction](slides/lecture12.pdf)||HW7. Mini-Lean $C$|
 |13|[Simple Type Inference](slides/lecture13.pdf)|||
 |14|[Polymorphic Type Inference](slides/lecture14.pdf)|||
-|15|Proof Automation||HW8. Agentic Proof Automation|
+|15|[Proof Synthesis](slides/lecture15.pdf)||HW8. Agentic Proof Synthesis|
 |-|Final Exam|||
 
 ## 명예의 전당
