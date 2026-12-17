@@ -90,7 +90,7 @@ Please do not easily throw away your precious learning opportunities.
 |2|[Lambda Calculus](slides/lecture2.pdf)|TAPL Part I|HW1. Slang|
 |3|[Simply Typed Lambda Calculus](slides/lecture3.pdf)|TAPL Part II|HW2. SimPL|
 |4|[Natural Deduction](slides/lecture4.pdf)|PAT Chap. 2||
-|5|[Curry-Howard Correspondence](slideds/lecture5.pdf)|PAT Chap. 3|HW3. Mini-Lean|
+|5|[Curry-Howard Correspondence](slides/lecture5.pdf)|PAT Chap. 3|HW3. Mini-Lean|
 |6|[Subtype](slides/lecture6.pdf)|TAPL Part III|HW4: SimPLUS|
 |7|[Inductive Type](slides/lecture7.pdf)|PAT Chap. 7||
 |8|[Recursion](slides/lecture8.pdf)|TAPL Part IV||
